@@ -1,0 +1,17 @@
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\bin\Debug\net8.0\SchoolProject.Service.deps.json
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\bin\Debug\net8.0\SchoolProject.Service.dll
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\bin\Debug\net8.0\SchoolProject.Service.pdb
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\bin\Debug\net8.0\SchoolProject.Date.dll
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\bin\Debug\net8.0\SchoolProject.Infrustructure.dll
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\bin\Debug\net8.0\SchoolProject.Date.pdb
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\bin\Debug\net8.0\SchoolProject.Infrustructure.pdb
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\obj\Debug\net8.0\SchoolProject.Service.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\obj\Debug\net8.0\SchoolProject.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\obj\Debug\net8.0\SchoolProject.Service.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\obj\Debug\net8.0\SchoolProject.Service.AssemblyInfo.cs
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\obj\Debug\net8.0\SchoolProject.Service.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\obj\Debug\net8.0\SchoolPr.DAAA73F9.Up2Date
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\obj\Debug\net8.0\SchoolProject.Service.dll
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\obj\Debug\net8.0\refint\SchoolProject.Service.dll
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\obj\Debug\net8.0\SchoolProject.Service.pdb
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Service\obj\Debug\net8.0\ref\SchoolProject.Service.dll

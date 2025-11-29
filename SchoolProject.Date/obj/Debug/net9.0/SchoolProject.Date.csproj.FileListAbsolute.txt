@@ -1,0 +1,15 @@
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\bin\Debug\net9.0\SchoolProject.Date.deps.json
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\bin\Debug\net9.0\SchoolProject.Date.runtimeconfig.json
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\bin\Debug\net9.0\SchoolProject.Date.dll
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\bin\Debug\net9.0\SchoolProject.Date.pdb
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\obj\Debug\net9.0\SchoolProject.Date.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\obj\Debug\net9.0\SchoolProject.Date.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\obj\Debug\net9.0\SchoolProject.Date.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\obj\Debug\net9.0\SchoolProject.Date.AssemblyInfo.cs
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\obj\Debug\net9.0\SchoolProject.Date.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\obj\Debug\net9.0\SchoolProject.Date.sourcelink.json
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\obj\Debug\net9.0\SchoolProject.Date.dll
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\obj\Debug\net9.0\refint\SchoolProject.Date.dll
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\obj\Debug\net9.0\SchoolProject.Date.pdb
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\obj\Debug\net9.0\SchoolProject.Date.genruntimeconfig.cache
+C:\Users\HP\Desktop\Asp.Net_Api\SchoolProject\SchoolProject.Date\obj\Debug\net9.0\ref\SchoolProject.Date.dll
