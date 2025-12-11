@@ -10,7 +10,7 @@ namespace SchoolProject.Infrustructure
 {
     public static class ModuleInfrastructureDependencies
     {
-        public static IServiceCollection AddInfrastructureDependencies(this IServiceCollection services,IConfiguration configuration)
+        public static IServiceCollection AddInfrastructureDependencies(this IServiceCollection services, IConfiguration configuration)
         {
 
             var connection = configuration.GetConnectionString("dbcontext");
@@ -21,7 +21,10 @@ namespace SchoolProject.Infrustructure
             });
 
             services.AddTransient<IStudentRepository, StudentRepository>();
-            services.AddTransient(typeof(IGenericRepositoryAsync<>),typeof(GenericRepositoryAsync<>));
+            services.AddTransient<IDepartmentRepository, DepartmentRepository>();
+            services.AddTransient<IInstructorRepository, InstructorRepository>();
+            services.AddTransient<ISubjentRepository, SubjentRepository>();
+            services.AddTransient(typeof(IGenericRepositoryAsync<>), typeof(GenericRepositoryAsync<>));
 
             return services;
         }

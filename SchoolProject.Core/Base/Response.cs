@@ -1,10 +1,8 @@
 ﻿using System.Net;
-
 namespace SchoolProject.Core.Base
 {
     public class Response<T>
     {
-
         public bool Succeeded { get; set; }
         public string Message { get; set; }
         public HttpStatusCode StatusCode { get; set; }
@@ -13,7 +11,6 @@ namespace SchoolProject.Core.Base
         //public Dictionary<string, List<string>> ErrorsBag { get; set; }
         public T Data { get; set; }
         public Response() { }
-
         public Response(T data, string message = null)
         {
             Succeeded = true;
@@ -30,9 +27,5 @@ namespace SchoolProject.Core.Base
             Succeeded = succeeded;
             Message = message;
         }
-
-
-
-
     }
 }

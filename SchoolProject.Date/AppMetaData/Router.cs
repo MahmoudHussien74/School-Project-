@@ -10,11 +10,9 @@
         {
             public const string prefix = Rule + "student" + "/";
             public const string List = prefix + "List";
-            public const string GetById = prefix +"{id}";
-
-
-
-
+            public const string GetById = prefix + "{id}";
+            public const string Create = prefix + "Create";
+            public const string Update = prefix + "Update";
         }
     }
 }

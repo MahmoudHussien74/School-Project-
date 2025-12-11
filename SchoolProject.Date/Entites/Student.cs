@@ -5,6 +5,7 @@ namespace SchoolProject.Date.Entites
     public class Student
     {
         [Key]
+
         public int StudID { get; set; }
         [StringLength(200)]
         public string Name { get; set; }
@@ -16,5 +17,6 @@ namespace SchoolProject.Date.Entites
 
         [ForeignKey("DID")]
         public virtual Department Department { get; set; }
+
     }
 }

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Core\\SchoolProject.Core.csproj": {}
+    "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Core\\SchoolProject.Core.csproj": {}
   },
   "projects": {
-    "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Core\\SchoolProject.Core.csproj": {
+    "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Core\\SchoolProject.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Core\\SchoolProject.Core.csproj",
+        "projectUniqueName": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Core\\SchoolProject.Core.csproj",
         "projectName": "SchoolProject.Core",
-        "projectPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Core\\SchoolProject.Core.csproj",
+        "projectPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Core\\SchoolProject.Core.csproj",
         "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Core\\obj\\",
+        "outputPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Core\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -32,14 +32,14 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj": {
-                "projectPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj"
+              "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj": {
+                "projectPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj"
               },
-              "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj": {
-                "projectPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj"
+              "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj": {
+                "projectPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj"
               },
-              "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Service\\SchoolProject.Service.csproj": {
-                "projectPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Service\\SchoolProject.Service.csproj"
+              "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Service\\SchoolProject.Service.csproj": {
+                "projectPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Service\\SchoolProject.Service.csproj"
               }
             }
           }
@@ -117,18 +117,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj": {
+    "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj",
+        "projectUniqueName": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj",
         "projectName": "SchoolProject.Date",
-        "projectPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj",
+        "projectPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj",
         "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\obj\\",
+        "outputPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -179,6 +179,10 @@
               "target": "Package",
               "version": "[13.1.0, )"
             },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
@@ -212,18 +216,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj": {
+    "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj",
+        "projectUniqueName": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj",
         "projectName": "SchoolProject.Infrustructure",
-        "projectPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj",
+        "projectPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj",
         "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\obj\\",
+        "outputPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -244,8 +248,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj": {
-                "projectPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj"
+              "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj": {
+                "projectPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj"
               }
             }
           }
@@ -277,6 +281,10 @@
             "MediatR": {
               "target": "Package",
               "version": "[13.1.0, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.0, )"
             },
             "Microsoft.EntityFrameworkCore": {
               "target": "Package",
@@ -315,18 +323,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Service\\SchoolProject.Service.csproj": {
+    "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Service\\SchoolProject.Service.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Service\\SchoolProject.Service.csproj",
+        "projectUniqueName": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Service\\SchoolProject.Service.csproj",
         "projectName": "SchoolProject.Service",
-        "projectPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Service\\SchoolProject.Service.csproj",
+        "projectPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Service\\SchoolProject.Service.csproj",
         "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Service\\obj\\",
+        "outputPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Service\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -347,11 +355,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj": {
-                "projectPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj"
+              "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj": {
+                "projectPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Date\\SchoolProject.Date.csproj"
               },
-              "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj": {
-                "projectPath": "C:\\Users\\HP\\Desktop\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj"
+              "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj": {
+                "projectPath": "D:\\Asp.Net_Api\\SchoolProject\\SchoolProject.Infrustructure\\SchoolProject.Infrustructure.csproj"
               }
             }
           }
@@ -417,7 +425,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

@@ -1,4 +1,5 @@
 using SchoolProject.Core;
+using SchoolProject.Core.Middleware;
 using SchoolProject.Infrustructure;
 using SchoolProject.Service;
 
@@ -16,8 +17,20 @@ builder.Services.AddInfrastructureDependencies(builder.Configuration)
                 .AddCoreDependencies();
 
 
+var MyAllowSpecificOrigins = "_myAllowSpecificOrigins";
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy(name: MyAllowSpecificOrigins,
+                      policy =>
+                      {
+                          policy.AllowAnyOrigin();
+                          policy.AllowAnyMethod();
+                          policy.AllowAnyHeader();
+                      });
+});
 
 var app = builder.Build();
+
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
@@ -25,8 +38,11 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI();
 }
-
+app.UseMiddleware<ErrorHandlerMiddleware>();
 app.UseHttpsRedirection();
+
+
+app.UseCors(MyAllowSpecificOrigins); // CORS
 
 app.UseAuthorization();
 
